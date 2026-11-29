@@ -37,6 +37,10 @@ def parse(html):
 
 def build(levels, counts):
     start = date.fromisoformat(min(levels))
+    # GitHub weeks start on Sunday; if the fetched window ever starts
+    # on another weekday, roll back to the previous Sunday so rows
+    # (Sun..Sat) line up with GitHub's own graph.
+    start -= __import__('datetime').timedelta(days=(start.weekday() + 1) % 7)
     total = sum(counts.values())
     active = sum(1 for v in levels.values() if v != "0")
     peak_d, peak_c = max(counts.items(), key=lambda x: x[1])
