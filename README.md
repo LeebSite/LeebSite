@@ -120,7 +120,12 @@
 
 ### `~/contributions`
 
-<img width="100%" src="assets/contribution-grid.svg" alt="Contribution grid — a light orb sweeps left to right lighting the squares" />
+<!-- pacman -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeebSite/LeebSite/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeebSite/LeebSite/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/LeebSite/LeebSite/output/pacman-contribution-graph.svg">
+</picture>
 
 
 ---
