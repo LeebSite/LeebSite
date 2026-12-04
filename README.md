@@ -91,16 +91,6 @@
 </p>
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=LeebSite&show_icons=true&hide_border=true&hide_rank=true&count_private=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub stats" />
-    </td>
-    <td valign="top" width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeebSite&layout=compact&langs_count=5&hide=cython,blade,c&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
-    </td>
-  </tr>
-</table>
-<table>
-  <tr>
     <td valign="top" width="33%">
       <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LeebSite&theme=github_dark" alt="Profile details" />
     </td>
@@ -112,9 +102,6 @@
     </td>
   </tr>
 </table>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LeebSite&bg_color=0d1117&color=58a6ff&line=2C5364&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
-</p>
 
 ---
 
