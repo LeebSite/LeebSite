@@ -81,6 +81,7 @@
 | [Inventara](https://github.com/LeebSite/Inventara) | Asset and inventory management | .NET 10, ASP.NET Core, SQL Server |
 | [LeebLabs Studio](https://github.com/LeebSite/LeebLabs-Studio) | AI studio for teachers and sellers | React, TypeScript, Vite |
 | [SIMIT](https://github.com/LeebSite/SIMIT) | Internship information system, built at Pertamina RU II Dumai | ASP.NET Core, SQL Server |
+| [GarudaPost](https://github.com/LeebSite/gci-technical-test) | Blog platform, technical test - Sanctum auth, Post CRUD | Laravel, Next.js, MySQL, Docker |
 
 ---
 
